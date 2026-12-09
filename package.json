@@ -1,0 +1,15 @@
+{
+  "name": "career-plus-kz",
+  "version": "1.0.0",
+  "description": "Карьера+ KZ — түлектерді жұмысқа орналастыру платформасы",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "demo": "node --no-warnings server.js --demo",
+    "test": "node --test --test-reporter=spec tests/api.test.js"
+  }
+}
